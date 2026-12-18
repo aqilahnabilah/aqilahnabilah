@@ -1,81 +1,34 @@
-<div align="center">
+# Hi, I'm Aqilah
 
-# Hi, I'm Aqilah Nabilah 👋
+I'm a final-year Software Engineering student at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA). I enjoy working on web and mobile applications, especially building features and figuring out how to make them work better.
 
-**Software Engineering Undergraduate | Internship Applicant**
+I'm currently working on MindHub for my final-year project and looking for a 24-week internship from **22 February to 7 August 2027**.
 
-Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)
-
-[LinkedIn](https://www.linkedin.com/in/aqilah-nabilah-mohd-hilmy-16690a269/) · [GitHub](https://github.com/aqilahnabilah)
-
-**Available for a 24-week internship: 22 February – 7 August 2027**
-
-</div>
-
----
-
-## About Me
-
-I'm a final-year Bachelor of Computer Science (Software Engineering) with Honours student at UMPSA. I enjoy building practical web and mobile applications, working with databases, and improving software quality through testing and validation.
-
-My academic projects have given me hands-on experience in full-stack development, mobile application development, database integration, and software quality assurance.
-
-I'm currently developing **MindHub**, a school counselling and student wellbeing system, as my final-year project. I'm looking for internship opportunities in software development, web development, mobile development, software QA, and related IT roles.
-
-## Technical Skills
-
-| Area | Technologies & skills |
-| --- | --- |
-| Web Development | HTML, CSS, JavaScript, PHP, Laravel |
-| Mobile Development | Flutter, Dart, Java, Android Studio |
-| Databases | MySQL, SQLite, Firebase Cloud Firestore |
-| Software Testing & QA | Functional testing, usability testing, performance testing, validation |
-| Development Tools | Git, GitHub, VS Code, XAMPP, Figma |
-
-## Featured Projects
+## Projects
 
 ### MindHub — School Counselling & Student Wellbeing System
+*Final-year project (ongoing) | Laravel, PHP, MySQL*
 
-**Final-year project · In development**  
-`Laravel` · `PHP` · `MySQL`
+A web system for students, counsellors and school management. My work includes mood check-ins, appointment booking, counselling records, assessments and user access control.
 
-A web-based system designed to support school counselling services and student wellbeing.
+Source code is private.
 
-- Developed role-based interfaces for students, counsellors, and school management.
-- Built workflows for mood check-ins, appointment management, counselling records, and assessments.
-- Worked on database design, access controls, and privacy-aware handling of student information.
+### [SAMS — Student Management Application](https://github.com/aqilahnabilah/sams-app)
+*Group project | Flutter, Dart, Firebase*
 
-*The repository is private. Project details and anonymised demonstration materials can be shared separately.*
+I worked on the Manage Co-curriculum module, including module registration, student credit claims, claim validation and the verification process for Pusat ADAB.
 
-### SAMS — Student Management Application
+### [SweetBites — Cake Shop Inventory System](https://github.com/ctnajwa/SQA_1AG1)
+*Group project | PHP, MySQL, HTML, CSS, JavaScript*
 
-**Academic group project · Manage Co-curriculum module**  
-`Flutter` · `Dart` · `Firebase Cloud Firestore`
+I was responsible for the Manage Ingredient Stock module, including stock records, input validation and ingredient wastage. I also carried out functional, usability and performance testing for my module.
 
-- Developed the co-curriculum module for student registration, credit claims, and administrative verification.
-- Implemented business-rule validation and claim status tracking.
-- Integrated student records and co-curriculum data with Cloud Firestore.
+## Skills
 
-[View repository](https://github.com/aqilahnabilah/sams-app)
+- **Web:** HTML, CSS, JavaScript, PHP, Laravel
+- **Mobile:** Java, Flutter, Dart
+- **Database:** MySQL, SQLite, Firebase Cloud Firestore
+- **Tools:** Git, GitHub, VS Code, Android Studio, XAMPP, Figma
+- **Testing:** Functional, usability and performance testing
 
-### SweetBites — Cake Shop Inventory System
-
-**Academic group project · Manage Ingredient Stock module**  
-`PHP` · `MySQL` · `HTML` · `CSS` · `JavaScript`
-
-- Developed ingredient stock management with create, read, update, and delete operations.
-- Implemented ingredient input validation and wastage recording.
-- Conducted functional, usability, and performance testing for the ingredient management module.
-
-[View group repository](https://github.com/ctnajwa/SQA_1AG1)
-
-## Currently Learning & Building
-
-- Android mobile application development through the HazeSense academic project.
-- Full-stack development, software testing, and practical system design.
-
-## Let's Connect
-
-I'm open to learning, collaborating, and contributing to real-world software projects during my industrial training.
-
-**LinkedIn:** [Aqilah Nabilah Mohd Hilmy](https://www.linkedin.com/in/aqilah-nabilah-mohd-hilmy-16690a269/)
+[LinkedIn](https://www.linkedin.com/in/aqilah-nabilah-mohd-hilmy-16690a269/)
