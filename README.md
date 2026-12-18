@@ -4,6 +4,8 @@ I'm a final-year Software Engineering student at Universiti Malaysia Pahang Al-S
 
 I'm currently working on MindHub for my final-year project and looking for a 24-week internship from **22 February to 7 August 2027**.
 
+[Portfolio website](https://aqilahnabilah.github.io/) · [LinkedIn](https://www.linkedin.com/in/aqilah-nabilah-mohd-hilmy-16690a269/)
+
 ## Projects
 
 ### MindHub — School Counselling & Student Wellbeing System
@@ -13,7 +15,7 @@ A web system for students, counsellors and school management. My work includes m
 
 Source code is private.
 
-### [SAMS — Student Management Application](https://github.com/aqilahnabilah/sams-app)
+### [SAMS — Student & Academic Management System](https://github.com/aqilahnabilah/sams-app)
 *Group project | Flutter, Dart, Firebase*
 
 I worked on the Manage Co-curriculum module, including module registration, student credit claims, claim validation and the verification process for Pusat ADAB.
@@ -31,4 +33,3 @@ I was responsible for the Manage Ingredient Stock module, including stock record
 - **Tools:** Git, GitHub, VS Code, Android Studio, XAMPP, Figma
 - **Testing:** Functional, usability and performance testing
 
-[LinkedIn](https://www.linkedin.com/in/aqilah-nabilah-mohd-hilmy-16690a269/)
